@@ -1,0 +1,71 @@
+2026-03-27 20:44:59 - Starting HotelsbookApplication using Java 17.0.17 with PID 55276 (C:\Users\jasti\Downloads\Udemy\Reserva_Hoteles\Backend\target\classes started by jasti in c:\Users\jasti\Downloads\Udemy\Reserva_Hoteles\Backend)
+2026-03-27 20:44:59 - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 20:45:00 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-27 20:45:00 - Finished Spring Data repository scanning in 45 ms. Found 3 JPA repository interfaces.
+2026-03-27 20:45:00 - Tomcat initialized with port 8080 (http)
+2026-03-27 20:45:00 - Starting service [Tomcat]
+2026-03-27 20:45:00 - Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-03-27 20:45:00 - Initializing Spring embedded WebApplicationContext
+2026-03-27 20:45:00 - Root WebApplicationContext: initialization completed in 647 ms
+2026-03-27 20:45:00 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-27 20:45:00 - HHH000026: Second-level cache disabled
+2026-03-27 20:45:00 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-27 20:45:00 - HikariPool-8 - Starting...
+2026-03-27 20:45:00 - HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@305b002b
+2026-03-27 20:45:00 - HikariPool-8 - Start completed.
+2026-03-27 20:45:00 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-27 20:45:00 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-8)']
+	Database driver: undefined/unknown
+	Database version: 8.4.7
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-27 20:45:00 - HHH000182: No default (no-argument) constructor for class: com.hotelsbook.entities.HotelServiceEntity (class must be instantiated by Interceptor)
+2026-03-27 20:45:00 - HHH000182: No default (no-argument) constructor for class: com.hotelsbook.entities.ReviewEntity (class must be instantiated by Interceptor)
+2026-03-27 20:45:00 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-27 20:45:00 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-27 20:45:01 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-27 20:45:01 - LiveReload server is running on port 35729
+2026-03-27 20:45:01 - Tomcat started on port 8080 (http) with context path '/'
+2026-03-27 20:45:01 - Started HotelsbookApplication in 1.974 seconds (process running for 24487.843)
+2026-03-27 20:45:01 - Condition evaluation unchanged
+2026-03-27 20:53:34 - Starting HotelsbookApplication using Java 17.0.17 with PID 55088 (C:\Users\jasti\Downloads\Udemy\Reserva_Hoteles\Backend\target\classes started by jasti in c:\Users\jasti\Downloads\Udemy\Reserva_Hoteles\Backend)
+2026-03-27 20:53:34 - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 20:53:34 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-27 20:53:34 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-27 20:53:36 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-27 20:53:37 - Finished Spring Data repository scanning in 179 ms. Found 3 JPA repository interfaces.
+2026-03-27 20:53:38 - Tomcat initialized with port 8080 (http)
+2026-03-27 20:53:38 - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 20:53:38 - Starting service [Tomcat]
+2026-03-27 20:53:38 - Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-03-27 20:53:39 - Initializing Spring embedded WebApplicationContext
+2026-03-27 20:53:39 - Root WebApplicationContext: initialization completed in 4086 ms
+2026-03-27 20:53:39 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-27 20:53:39 - HHH000412: Hibernate ORM core version 6.6.45.Final
+2026-03-27 20:53:39 - HHH000026: Second-level cache disabled
+2026-03-27 20:53:40 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-27 20:53:40 - HikariPool-1 - Starting...
+2026-03-27 20:53:41 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4f7cfc3
+2026-03-27 20:53:41 - HikariPool-1 - Start completed.
+2026-03-27 20:53:41 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-27 20:53:41 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.4.7
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-27 20:53:43 - HHH000182: No default (no-argument) constructor for class: com.hotelsbook.entities.HotelServiceEntity (class must be instantiated by Interceptor)
+2026-03-27 20:53:43 - HHH000182: No default (no-argument) constructor for class: com.hotelsbook.entities.ReviewEntity (class must be instantiated by Interceptor)
+2026-03-27 20:53:43 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-27 20:53:43 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-27 20:53:44 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-27 20:53:45 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-27 20:53:47 - LiveReload server is running on port 35729
+2026-03-27 20:53:47 - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 20:53:47 - Tomcat started on port 8080 (http) with context path '/'
+2026-03-27 20:53:47 - Started HotelsbookApplication in 14.368 seconds (process running for 16.235)

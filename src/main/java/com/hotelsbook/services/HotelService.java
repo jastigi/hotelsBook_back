@@ -76,23 +76,33 @@ public class HotelService {
             return new ArrayList<>(dto);
         } else {
             // Paso 2: Obtener los IDs de los hoteles
-            List<Long> hotelIds = availableHotels.stream().map(HotelAvailable::getId).collect(Collectors.toList());
+            List<Long> hotelIds = availableHotels.stream().map(HotelAvailable::getId).distinct().collect(Collectors.toList());
 
             // Paso 3: Consumir el microservicio de servicios de hotel
-            List<HotelServicesDTO> hotelServices = hotelServiceClient.getHotelServices(hotelIds);
+            List<HotelServicesDTO> hotelServices = new ArrayList<>();
+            try {
+                hotelServices = hotelServiceClient.getHotelServices(hotelIds);
+            } catch (Exception e) {
+                logger.error("No se pudo conectar con el microservicio de servicios", e);
+            }
 
             // Paso 4: Consumir el microservicio de reviews de hotel
-            List<HotelReviewDTO> hotelReviews = hotelReviewClient.getHotelReviews(hotelIds);
+            List<HotelReviewDTO> hotelReviews = new ArrayList<>();
+            try {
+                hotelReviews = hotelReviewClient.getHotelReviews(hotelIds);
+            } catch (Exception e) {
+                logger.error("No se pudo conectar con el microservicio de reviews", e);
+            }
 
             // Paso 5: Combinar los resultados de servicios y reviews
             Map<Long, List<ServiceDTO>> servicesByHotelId = hotelServices.stream()
                     .collect(Collectors.toMap(HotelServicesDTO::getHotelId,
                             hotel -> hotel.getServices().stream()
                                     .map(sr -> new ServiceDTO(sr.getServiceId(), sr.getServiceName()))
-                                    .collect(Collectors.toList())));
+                                    .collect(Collectors.toList()), (v1, v2) -> v1));
 
             Map<Long, Double> reviewsByHotelId = hotelReviews.stream()
-                    .collect(Collectors.toMap(HotelReviewDTO::getHotelId, HotelReviewDTO::getAverageCalification));
+                    .collect(Collectors.toMap(HotelReviewDTO::getHotelId, HotelReviewDTO::getAverageCalification, (v1, v2) -> v1));
 
             // Paso 6: Agrupar y mapear los resultados
             return availableHotels.stream().map(hotel -> {
